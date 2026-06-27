@@ -1,0 +1,16 @@
+{
+  "name": "evfilter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build eth_getLogs filter ranges from block windows and topic lists.",
+  "author": "Evan Bryant",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/filter.ts && node --experimental-strip-types --check src/evfilter.ts && node --experimental-strip-types --check tests/evfilter.test.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
